@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-800;
+  }
+  
+  body {
+    @apply bg-dark text-gray-100 antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-dark-card/40 backdrop-blur-xl border border-gray-800 rounded-2xl;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-accent-pink via-accent-purple to-accent-gold bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-primary text-white px-6 py-3 rounded-xl font-semibold 
+           hover:shadow-lg hover:shadow-accent-pink/50 transition-all duration-300 
+           hover:scale-105 active:scale-95;
+  }
+
+  .btn-outline {
+    @apply border-2 border-accent-pink text-accent-pink px-6 py-3 rounded-xl font-semibold
+           hover:bg-accent-pink hover:text-white transition-all duration-300
+           hover:shadow-lg hover:shadow-accent-pink/50;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-dark-lighter border border-gray-700 rounded-xl
+           text-gray-100 placeholder-gray-500 focus:outline-none focus:border-accent-pink
+           focus:ring-2 focus:ring-accent-pink/20 transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-primary/20;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1A1A1A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #6B21A8, #EC4899);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #7C3AED, #F472B6);
+}
